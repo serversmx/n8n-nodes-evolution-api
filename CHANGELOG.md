@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.2] - 2026-12-02
+
+Documentation release: no code changes. Published so the README shown on npm matches the repository.
+
+### Changed
+
+- README: compatibility and installation sections describe n8n 3.x as current (tested in production on n8n 3.4.2).
+- Screenshots retaken on n8n 3.4.2, plus new ones of the Community Nodes install dialog, the Evolution API v2 credential form and
+  the operation picker.
+
 ## [0.1.1] - 2026-12-02
 
 Maintenance release: development tooling brought up to date for n8n 3.x. No functional changes.
