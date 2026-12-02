@@ -28,7 +28,7 @@ trigger. 13 resources, 101 operations, zero runtime dependencies, usable as an A
 
 ## Screenshots and examples
 
-Taken in n8n 2.40.7 with the example workflows in [`examples/workflows`](examples/workflows) (sample data is fictional and pinned, so you can open them without an Evolution API server). Import a file with **Workflows → Import from File**, then select your own credentials.
+Taken in n8n 3.4.2 with the example workflows in [`examples/workflows`](examples/workflows) (sample data is fictional and pinned, so you can open them without an Evolution API server). Import a file with **Workflows → Import from File**, then select your own credentials.
 
 | File | What it does |
 |---|---|
@@ -41,6 +41,10 @@ Taken in n8n 2.40.7 with the example workflows in [`examples/workflows`](example
 |---|---|
 | ![Evolution API Trigger parameters](assets/screenshots/trigger-automatic-mode.png) | ![Send text](assets/screenshots/message-send-text.png) |
 
+The operation picker for a resource (here Message), with a description for every operation:
+
+![Message operations](assets/screenshots/message-operations.png)
+
 **Evolution API + Chatwoot:**
 
 ![Evolution API and Chatwoot workflow](assets/screenshots/workflow-evolution-chatwoot.png)
@@ -52,12 +56,12 @@ In n8n: **Settings → Community Nodes → Install** and enter
 `N8N_CUSTOM_EXTENSIONS` image or run `npm install @renatoascencio/n8n-nodes-evolution-api` in your
 n8n installation's custom-nodes directory.
 
-**n8n 2.x**: community nodes install normally (unverified packages are allowed by default). Tested with n8n 3.4.x.
+**n8n 2.x**: community nodes install normally (unverified packages are allowed by default).
 
-**n8n 3.0** (scheduled October 2026) turns unverified community packages off by default
-(`N8N_UNVERIFIED_PACKAGES_ENABLED` changes from `true` to `false`). Until this package is verified
-by n8n, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on self-hosted n8n 3.0+ instances to keep
-installing and using it.
+**n8n 3.x**: since n8n 3.0, unverified community packages are off by default
+(`N8N_UNVERIFIED_PACKAGES_ENABLED` changed from `true` to `false`). Until this package is verified
+by n8n, set `N8N_UNVERIFIED_PACKAGES_ENABLED=true` on self-hosted n8n 3.x instances to install
+and load it. The package is tested in production on n8n 3.4.2 (`n8n-workflow` 3.4.1).
 
 > **Already using another Evolution API community node?** Uninstall
 > [`n8n-nodes-evolution-api`](https://www.npmjs.com/package/n8n-nodes-evolution-api) or
@@ -302,7 +306,7 @@ nodes as AI Agent tools).
 | Component | Versions |
 |---|---|
 | Evolution API | **2.3.7** (tested against its sources) and **2.4.0-rc2** (2.4-only features are marked in the UI, see above; 2.4 requires server license activation). `develop`/nightly builds are **not supported** — they change contract details from release to release (and had at least one release-blocking regression in instance creation at the time this node was built). **Evolution Go is not supported** (different API entirely). |
-| n8n | 2.x (built and tested against `n8n-workflow` ~2.13); expected to keep working on n8n 3.0 once you enable unverified packages, see [Installation](#installation). |
+| n8n | 2.x and 3.x: tested in production on n8n 3.4.2 (built against `n8n-workflow` ~3.4.1); on 3.x you must enable unverified packages, see [Installation](#installation). |
 | Node.js | 18+ |
 
 ## Development
