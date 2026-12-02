@@ -56,6 +56,10 @@ In n8n: **Settings → Community Nodes → Install** and enter
 `N8N_CUSTOM_EXTENSIONS` image or run `npm install @renatoascencio/n8n-nodes-evolution-api` in your
 n8n installation's custom-nodes directory.
 
+![Install community node dialog](assets/screenshots/install-community-node.png)
+
+*Settings > Community Nodes > Install, with the package name filled in and the risk checkbox ticked.*
+
 **n8n 2.x**: community nodes install normally (unverified packages are allowed by default).
 
 **n8n 3.x**: since n8n 3.0, unverified community packages are off by default
@@ -78,6 +82,10 @@ API). Credential type names are global per n8n instance, so credentials you save
 Evolution package are left untouched and can be deleted separately.
 
 ## Credentials: "Evolution API v2"
+
+![Evolution API v2 credential form](assets/screenshots/credentials.png)
+
+*The Evolution API v2 credential in n8n, filled in with sample values (the API key is masked).*
 
 | Field | Description |
 |---|---|
