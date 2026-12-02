@@ -52,7 +52,7 @@ In n8n: **Settings → Community Nodes → Install** and enter
 `N8N_CUSTOM_EXTENSIONS` image or run `npm install @renatoascencio/n8n-nodes-evolution-api` in your
 n8n installation's custom-nodes directory.
 
-**n8n 2.x**: community nodes install normally (unverified packages are allowed by default).
+**n8n 2.x**: community nodes install normally (unverified packages are allowed by default). Tested with n8n 3.4.x.
 
 **n8n 3.0** (scheduled October 2026) turns unverified community packages off by default
 (`N8N_UNVERIFIED_PACKAGES_ENABLED` changes from `true` to `false`). Until this package is verified
