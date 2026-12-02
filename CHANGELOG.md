@@ -4,6 +4,14 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-02
+
+Maintenance release: development tooling brought up to date for n8n 3.x. No functional changes.
+
+### Changed
+
+- Dev tooling: ESLint 9.29.0, `@typescript-eslint` 8.70, `@n8n/eslint-plugin-community-nodes` 1.5.0 and `n8n-workflow` 3.4.1. Build, lint and all 1665 tests pass; tested with n8n 3.4.x.
+
 ## [0.1.0] - 2026-09-25
 
 Initial release, verified route-by-route against the Evolution API 2.3.7 and 2.4.0-rc2 source
